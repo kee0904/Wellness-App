@@ -1,0 +1,6 @@
+{
+  "name": "Wellness",
+  "description": "A modern, minimalist health & wellness app to track Move, Nourish, Recharge, and Dream metrics alongside AI-guided holistic insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
